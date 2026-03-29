@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>chat</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <!-- Google Fonts: DM Mono for that clean minimal vibe -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/x-icon" href="https://emojiisland.com/cdn/shop/products/Speech_Bubble_Emoji_grande.png?v=1571606035">
+</head>
+<body>
+
+  <!-- Name overlay shown once -->
+  <div id="name-overlay">
+    <div id="name-box">
+      <p class="name-label">what's your name?</p>
+      <input type="text" id="name-input" maxlength="24" placeholder="enter name..." autocomplete="off" />
+      <button id="name-btn">join</button>
+    </div>
+  </div>
+
+  <!-- Main chat UI -->
+  <div id="app" class="hidden">
+    <header>
+      <span id="header-title">chat</span>
+      <span id="online-dot" title="connected"></span>
+    </header>
+
+    <div id="typing-bar"><!-- e.g. "ali is typing..." --></div>
+
+    <div id="messages"></div>
+
+    <div id="input-area">
+      <input type="text" id="msg-input" maxlength="1000" placeholder="type a message..." autocomplete="off" />
+      <button id="send-btn">send</button>
+    </div>
+  </div>
+
+  <!-- Notification toast -->
+  <div id="toast"></div>
+
+  <script src="https://cdn.socket.io/4.7.4/socket.io.min.js"></script>
+  <script src="/static/js/chat.js"></script>
+</body>
+</html>
